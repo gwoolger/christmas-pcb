@@ -4,6 +4,8 @@
 
 This is a custom PCB shaped like a bauble that flashes a series of 10 LED's in sequence using a combination of a 555 timing circuit and a 4017 IC to drive the LED's
 
+It also has a custom silkscreen saying "Merry Christmas"
+
 ## the PCB
 
 Was made in EasyEDA.
