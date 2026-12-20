@@ -10,11 +10,13 @@ Was made in EasyEDA.
 
 The entire project can be downloaded and imported from [this](EasyEDA-Christmas-PCB.zip) .zip file without need to be unzipped.
 
+The gerber file to get the PCB made can be found [here](Gerbers.zip)
+
 ![Schematic](images/PCB-Schematic.png)
 
 ![Routing](images/PCB-routing.png)
 
-For the unzipped zip file, see [here](EasyEDA-Christmas-PCB-unzipped/)
+For the unzipped zip file contents, see [Schematic.json](1-Schematic_Christmas_PCB.json) and [PCB-PCB.json](1-PCB_PCB_Christmas_PCB.json)
 
 ## BOM
 
