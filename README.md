@@ -6,7 +6,7 @@ This is a custom PCB shaped like a bauble that flashes a series of 10 LED's in s
 
 It also has a custom silkscreen saying "Merry Christmas"
 
-All the files in [temp/](temp/) are temporary to pass the repo checks, as it isn't picking up the EasyEDA files.
+All the files in [temp/](temp/) are temporary to pass the repo checks, as it isn't picking up the EasyEDA files. (They are not full, just exactly copied from the EasyEDA .json files)
 
 ## the PCB
 
